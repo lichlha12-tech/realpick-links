@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-11-14",
-  "title": "엑셀·회의 보드, 이제 말로 만든다",
-  "source_name": "Anthropic 공식 발표",
-  "source_url": "https://claude.com/resources/articles/sheets-whiteboards-data",
-  "permalink": "https://www.instagram.com/real_aiwork/p/DfuDucPFIvy/",
-  "permalink_threads": "https://www.threads.com/@real_aiwork/post/DfuD6xBH4GS"
- },
- {
   "date": "2026-11-16",
   "title": "65만 원부터 화면 없이 되는 AI 안경 3가지",
   "source_name": "연합뉴스·전자신문·구글 코리아 블로그·매일경제",
@@ -419,5 +411,12 @@
   "source_name": "모두의 AI 배움터 · 2026 전국민 AI 페스티벌 공식 사이트 (2026-12-19 확인)",
   "source_url": "https://festival.ailearn4all.kr/festival/2026_aifestival/",
   "permalink": "https://www.instagram.com/reel/DhIEQUhii2S/"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "챗GPT 화면 공유 무료 플랜도 지금 바로 될까?",
+  "source_name": "OpenAI 공식 발표 (Introducing GPT-Live-1.2, 2026-12-18)",
+  "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+  "permalink": "https://www.instagram.com/reel/DhJ6SUIBOEf/"
  }
 ]
