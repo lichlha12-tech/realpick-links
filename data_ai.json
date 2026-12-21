@@ -1,13 +1,6 @@
 [
  {
   "date": "2026-11-16",
-  "title": "유료 AI 3개 다 결제 중? 무료로 나눠 쓰는 법",
-  "source_name": "OpenAI·Anthropic·Google 공식 요금 페이지",
-  "source_url": "https://chatgpt.com/pricing",
-  "permalink": "https://www.instagram.com/p/DfyyXPDD4Iu/"
- },
- {
-  "date": "2026-11-16",
   "title": "제미나이 4 Hydrogen 핵심 3가지",
   "source_name": "구글 발표·Tom's Guide",
   "source_url": "https://blog.google",
@@ -418,5 +411,12 @@
   "source_name": "OpenAI Codex 공식 문서(Follow a goal)·쿡북 (2026-12-20 확인)",
   "source_url": "https://learn.chatgpt.com/use-cases/follow-goals",
   "permalink": "https://www.instagram.com/reel/DhKpJu3sqSC/"
+ },
+ {
+  "date": "2026-12-21",
+  "title": "GPT-6.3 아스트라 영상·음성 분석 무료 계정도 될까?",
+  "source_name": "OpenAI 공식 발표(Introducing GPT-6.3 Astra)·ChatGPT 릴리즈 노트 (2026-12-21 확인)",
+  "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "permalink": "https://www.instagram.com/reel/DhMd5GUPp-w/"
  }
 ]
