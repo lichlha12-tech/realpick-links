@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-11-16",
-  "title": "제미나이 4 Hydrogen 핵심 3가지",
-  "source_name": "구글 발표·Tom's Guide",
-  "source_url": "https://blog.google",
-  "permalink": "https://www.instagram.com/reel/Dfzem0fj_ML/"
- },
- {
   "date": "2026-11-17",
   "title": "챗GPT가 내 대신 장보고 결제까지? 'ChatGPT 월렛' 핵심 3가지",
   "source_name": "OpenAI Community · The Paypers · The Decoder",
@@ -418,5 +411,12 @@
   "source_name": "OpenAI 공식 발표(Introducing GPT-6.3 Astra)·ChatGPT 릴리즈 노트 (2026-12-21 확인)",
   "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
   "permalink": "https://www.instagram.com/reel/DhMd5GUPp-w/"
+ },
+ {
+  "date": "2026-12-21",
+  "title": "나노바나나3 vs GPT-6.3 무료는 어디까지? 디자인·웹 나눠 쓰기",
+  "source_name": "Google Gemini API · OpenAI 공식 문서 (2026-12-21 확인)",
+  "source_url": "https://ai.google.dev/gemini-api/docs/image-generation",
+  "permalink": "https://www.instagram.com/reel/DhNN2woA2fn/"
  }
 ]
