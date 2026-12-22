@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-11-17",
-  "title": "연휴 운전 일정, Ask Maps에 물어보세요",
-  "source_name": "Google AI 블로그 · ZDNET · The Verge",
-  "source_url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-  "permalink": "https://www.instagram.com/p/Df2JfR4D9Yw/"
- },
- {
   "date": "2026-11-18",
   "title": "질문 한 줄이 답을 바꿔요",
   "source_name": "OpenAI·Anthropic·Google 공식 프롬프트 가이드",
@@ -418,5 +411,12 @@
   "source_name": "Anthropic 공식 발표 (2026-12-21 확인)",
   "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
   "permalink": "https://www.instagram.com/reel/DhPCk99wrwl/"
+ },
+ {
+  "date": "2026-12-22",
+  "title": "제미나이 헬륨 토큰 40% 절감 무료 앱에서도 써질까?",
+  "source_name": "Google Official Blog · DeepMind · 테크수다 (2026-12-22 확인)",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "permalink": "https://www.instagram.com/reel/DhPysM-BUmB/"
  }
 ]
