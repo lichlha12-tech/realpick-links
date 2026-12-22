@@ -1,13 +1,6 @@
 [
  {
   "date": "2026-11-17",
-  "title": "챗GPT가 내 대신 장보고 결제까지? 'ChatGPT 월렛' 핵심 3가지",
-  "source_name": "OpenAI Community · The Paypers · The Decoder",
-  "source_url": "https://community.openai.com/t/introducing-chatgpt-wallet/1416044",
-  "permalink": "https://www.instagram.com/p/Df1Dbrskrg5/"
- },
- {
-  "date": "2026-11-17",
   "title": "연휴 운전 일정, Ask Maps에 물어보세요",
   "source_name": "Google AI 블로그 · ZDNET · The Verge",
   "source_url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
@@ -418,5 +411,12 @@
   "source_name": "Google Gemini API · OpenAI 공식 문서 (2026-12-21 확인)",
   "source_url": "https://ai.google.dev/gemini-api/docs/image-generation",
   "permalink": "https://www.instagram.com/reel/DhNN2woA2fn/"
+ },
+ {
+  "date": "2026-12-22",
+  "title": "클로드 5.6 출시 무료 계정도 바로 될까?",
+  "source_name": "Anthropic 공식 발표 (2026-12-21 확인)",
+  "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "permalink": "https://www.instagram.com/reel/DhPCk99wrwl/"
  }
 ]
