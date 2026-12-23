@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-11-18",
-  "title": "총무 혼자 하던 일 AI가 합니다",
-  "source_name": "OpenAI 공식 발표·도움말",
-  "source_url": "https://openai.com/index/group-chats-in-chatgpt/",
-  "permalink": "https://www.instagram.com/reel/Df4Pm1wjGDe/"
- },
- {
   "date": "2026-11-19",
   "title": "회의 끝나고 5분, 회의록은 AI가 씁니다",
   "source_name": "OpenAI · Anthropic · Google 공식 도움말",
@@ -418,5 +411,12 @@
   "source_name": "Anthropic 공식 (claude.com)",
   "source_url": "https://claude.com/product/cowork",
   "permalink": "https://www.instagram.com/reel/DhRnXpJh8PB/"
+ },
+ {
+  "date": "2026-12-23",
+  "title": "클로드 코드+n8n 비개발자도 될까? 자동화 3단계",
+  "source_name": "Official n8n Skills (github.com/n8n-io/skills)",
+  "source_url": "https://github.com/n8n-io/skills",
+  "permalink": "https://www.instagram.com/reel/DhSXbr5hVxi/"
  }
 ]
