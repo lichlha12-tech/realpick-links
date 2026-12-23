@@ -1,13 +1,6 @@
 [
  {
   "date": "2026-11-18",
-  "title": "질문 한 줄이 답을 바꿔요",
-  "source_name": "OpenAI·Anthropic·Google 공식 프롬프트 가이드",
-  "source_url": "https://platform.openai.com/docs/guides/prompt-engineering",
-  "permalink": "https://www.instagram.com/reel/Df3ipy6DF-F/"
- },
- {
-  "date": "2026-11-18",
   "title": "총무 혼자 하던 일 AI가 합니다",
   "source_name": "OpenAI 공식 발표·도움말",
   "source_url": "https://openai.com/index/group-chats-in-chatgpt/",
@@ -418,5 +411,12 @@
   "source_name": "Google Official Blog · DeepMind · 테크수다 (2026-12-22 확인)",
   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
   "permalink": "https://www.instagram.com/reel/DhPysM-BUmB/"
+ },
+ {
+  "date": "2026-12-23",
+  "title": "클로드 코워크 무료 계정도 될까?",
+  "source_name": "Anthropic 공식 (claude.com)",
+  "source_url": "https://claude.com/product/cowork",
+  "permalink": "https://www.instagram.com/reel/DhRnXpJh8PB/"
  }
 ]
