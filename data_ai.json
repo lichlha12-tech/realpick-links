@@ -1,13 +1,6 @@
 [
  {
   "date": "2026-11-19",
-  "title": "회의 끝나고 5분, 회의록은 AI가 씁니다",
-  "source_name": "OpenAI · Anthropic · Google 공식 도움말",
-  "source_url": "https://help.openai.com/en/articles/7730893-data-controls-faq",
-  "permalink": "https://www.instagram.com/reel/Df6EchMiBzO/"
- },
- {
-  "date": "2026-11-19",
   "title": "엑셀 함수 하나도 몰라도 됩니다",
   "source_name": "Microsoft Support (SUMIF · XLOOKUP · DATEDIF)",
   "source_url": "https://support.microsoft.com/en-us/excel/functions/sumif-function",
@@ -418,5 +411,12 @@
   "source_name": "Official n8n Skills (github.com/n8n-io/skills)",
   "source_url": "https://github.com/n8n-io/skills",
   "permalink": "https://www.instagram.com/reel/DhSXbr5hVxi/"
+ },
+ {
+  "date": "2026-12-24",
+  "title": "챗GPT 닷츠 봇 없이 회의록 될까? 맥 설정 3단계",
+  "source_name": "OpenAI ChatGPT Learn 공식 문서 (learn.chatgpt.com/docs/dots/meetings)",
+  "source_url": "https://learn.chatgpt.com/docs/dots/meetings",
+  "permalink": "https://www.instagram.com/reel/DhUMLToP901/"
  }
 ]
