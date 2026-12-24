@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-11-19",
-  "title": "엑셀 함수 하나도 몰라도 됩니다",
-  "source_name": "Microsoft Support (SUMIF · XLOOKUP · DATEDIF)",
-  "source_url": "https://support.microsoft.com/en-us/excel/functions/sumif-function",
-  "permalink": "https://www.instagram.com/reel/Df60ZEWD4JN/"
- },
- {
   "date": "2026-11-20",
   "title": "클로드 엑셀 연동, 파일만 올리면 차트까지 3단계?",
   "source_name": "",
@@ -418,5 +411,12 @@
   "source_name": "OpenAI ChatGPT Learn 공식 문서 (learn.chatgpt.com/docs/dots/meetings)",
   "source_url": "https://learn.chatgpt.com/docs/dots/meetings",
   "permalink": "https://www.instagram.com/reel/DhUMLToP901/"
+ },
+ {
+  "date": "2026-12-24",
+  "title": "챗GPT 사운드 생성 무료 계정도 될까? 실전 3단계",
+  "source_name": "OpenAI Help Center (Generating sound in ChatGPT and Codex)",
+  "source_url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+  "permalink": "https://www.instagram.com/reel/DhU8PMeAe36/"
  }
 ]
