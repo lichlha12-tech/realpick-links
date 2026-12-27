@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-11-21",
-  "title": "AI 모델 얼굴 10초 고정 어떻게 할까요?",
-  "source_name": "",
-  "source_url": "https://blog.google/products-and-platforms/products/gemini/updated-image-editing-model/",
-  "permalink": "https://www.instagram.com/reel/DgAB3X_iVqg/"
- },
- {
   "date": "2026-11-22",
   "title": "거절·사과 메일 막힐 때, AI 이메일 작성 10초 톤 조절법",
   "source_name": "",
@@ -418,5 +411,12 @@
   "source_name": "Google 고객센터 (Gemini에서 작업 예약 만들기 및 관리하기)",
   "source_url": "https://support.google.com/gemini/answer/17094710?hl=ko",
   "permalink": "https://www.instagram.com/reel/DhaF0DBBASn/"
+ },
+ {
+  "date": "2026-12-27",
+  "title": "클로드 로그인 저장 한국 무료도 될까? 보안 모드 2가지",
+  "source_name": "Anthropic 공식 고객센터 (Save logins so Claude can sign in for you)",
+  "source_url": "https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you",
+  "permalink": "https://www.instagram.com/reel/Dhb6k6XzCcY/"
  }
 ]
