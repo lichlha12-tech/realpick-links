@@ -1,13 +1,6 @@
 [
  {
   "date": "2026-11-23",
-  "title": "질문만 하던 AI, 알아서 일하게 켜는 3가지 기능",
-  "source_name": "Google Gemini",
-  "source_url": "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt",
-  "permalink": "https://www.instagram.com/p/DgEXkMLj_Th/"
- },
- {
-  "date": "2026-11-23",
   "title": "AI 에이전트, 내 대신 클릭·예약까지 진짜 해줄까?",
   "source_name": "OpenAI · Anthropic · Google",
   "source_url": "https://help.openai.com/en/articles/11752874-chatgpt-agent",
@@ -418,5 +411,12 @@
   "source_name": "Claude 공식 다운로드·고객센터·Gizmodo·The Next Web·디지털투데이",
   "source_url": "https://claude.com/download",
   "permalink": "https://www.instagram.com/reel/DhhEJ7IoeTC/"
+ },
+ {
+  "date": "2026-12-29",
+  "title": "제미나이 미니 챗, 창 바꿔 복붙 안 해도 화면 보고 답해 줄까?",
+  "source_name": "Google 공식 다운로드·고객센터·릴리스 노트·AI매터스·Ira Skills",
+  "source_url": "https://gemini.google/desktop/",
+  "permalink": "https://www.instagram.com/reel/Dhh0PJ2pFYi/"
  }
 ]
