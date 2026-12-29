@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-11-22",
-  "title": "메타 vs 삼성·구글 AI 안경, 지금 살 모델은?",
-  "source_name": "",
-  "source_url": "https://www.koreaherald.com/article/10938540",
-  "permalink": "https://www.instagram.com/reel/DgCoQojALod/"
- },
- {
   "date": "2026-11-23",
   "title": "질문만 하던 AI, 알아서 일하게 켜는 3가지 기능",
   "source_name": "Google Gemini",
@@ -418,5 +411,12 @@
   "source_name": "Yahoo Tech·ContextBolt·LimitDigest 보도",
   "source_url": "https://tech.yahoo.com/ai/chatgpt/articles/chatgpt-skydive-lands-windows-chatgpt-235829319.html",
   "permalink": "https://www.instagram.com/reel/DhcqnBMygt0/"
+ },
+ {
+  "date": "2026-12-29",
+  "title": "클로드 앱 PC 감시 논란 내 컴퓨터는 안전할까? 확인·업데이트 3단계",
+  "source_name": "Claude 공식 다운로드·고객센터·Gizmodo·The Next Web·디지털투데이",
+  "source_url": "https://claude.com/download",
+  "permalink": "https://www.instagram.com/reel/DhhEJ7IoeTC/"
  }
 ]
