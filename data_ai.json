@@ -1,13 +1,6 @@
 [
  {
   "date": "2026-11-24",
-  "title": "자소서 ai 판독기, 직접 써도 80% 뜬다면 몇 %까지 괜찮을까?",
-  "source_name": "무하유 카피킬러 · Anthropic · OpenAI · GPTZero",
-  "source_url": "https://www.copykiller.com/service-info/gpt-killer",
-  "permalink": "https://www.instagram.com/reel/DgG8T8DEq_z/"
- },
- {
-  "date": "2026-11-24",
   "title": "ai면접연습, 무료로 어디까지 되고 꼬리질문 어떻게 잡을까?",
   "source_name": "마이다스인 잡다(JOBDA) · OpenAI · Google Gemini · 뷰인터 · 사람인",
   "source_url": "https://www.jobda.im/acca/test",
@@ -418,5 +411,12 @@
   "source_name": "조선일보·동아일보·에이닷올 공식 안내·SK텔레콤 뉴스룸·월요신문",
   "source_url": "https://www.chosun.com/economy/tech_it/2026/12/30/FFTN3BIQYBC7VIFWDJE6WQYTNA/",
   "permalink": "https://www.instagram.com/reel/DhmNukXhMr-/"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "클로드 퀵 라이트 무료! 말만 하면 바로 써줄까? 켜는 법 3단계",
+  "source_name": "Anthropic 공식 고객지원 문서·Anthropic 공식 아티클·ZDNET",
+  "source_url": "https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop",
+  "permalink": "https://www.instagram.com/reel/Dhm9y89M7vm/"
  }
 ]
