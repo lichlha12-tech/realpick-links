@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-11-24",
-  "title": "ai면접연습, 무료로 어디까지 되고 꼬리질문 어떻게 잡을까?",
-  "source_name": "마이다스인 잡다(JOBDA) · OpenAI · Google Gemini · 뷰인터 · 사람인",
-  "source_url": "https://www.jobda.im/acca/test",
-  "permalink": "https://www.instagram.com/reel/DgHsX3KFadu/"
- },
- {
   "date": "2026-11-25",
   "title": "노트북lm, 무료로 어디까지 쓸 수 있고 거짓말 없이 답하게 할까?",
   "source_name": "Google NotebookLM (Gemini Notebook) 공식 고객센터",
@@ -418,5 +411,12 @@
   "source_name": "Anthropic 공식 고객지원 문서·Anthropic 공식 아티클·ZDNET",
   "source_url": "https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop",
   "permalink": "https://www.instagram.com/reel/Dhm9y89M7vm/"
+ },
+ {
+  "date": "2027-01-01",
+  "title": "1월 5일 제미나이 정책 변경 사람 작품처럼 꾸미면 정지 위험 꼭 확인할 3가지",
+  "source_name": "Google 공식 생성형 AI 금지된 사용 정책 미리보기 (2027-01-05 시행)",
+  "source_url": "https://policies.google.com/terms/generative-ai/use-policy/update?hl=ko",
+  "permalink": "https://www.instagram.com/reel/DhoymK2S60-/"
  }
 ]
