@@ -1,13 +1,6 @@
 [
  {
   "date": "2026-11-25",
-  "title": "노트북lm, 무료로 어디까지 쓸 수 있고 거짓말 없이 답하게 할까?",
-  "source_name": "Google NotebookLM (Gemini Notebook) 공식 고객센터",
-  "source_url": "https://support.google.com/notebooklm/answer/14273541?hl=ko",
-  "permalink": "https://www.instagram.com/reel/DgJ0GoeviNh/"
- },
- {
-  "date": "2026-11-25",
   "title": "온디바이스 AI, 내 폰도 될까? 비행기 모드에서 통역은 돼요",
   "source_name": "삼성전자 Galaxy AI 공식 페이지·삼성전자서비스, Apple 뉴스룸",
   "source_url": "https://www.samsung.com/sec/galaxy-ai/",
@@ -418,5 +411,12 @@
   "source_name": "Google 공식 생성형 AI 금지된 사용 정책 미리보기 (2027-01-05 시행)",
   "source_url": "https://policies.google.com/terms/generative-ai/use-policy/update?hl=ko",
   "permalink": "https://www.instagram.com/reel/DhoymK2S60-/"
+ },
+ {
+  "date": "2027-01-01",
+  "title": "슬랙에서 @Build 소환! 커서 팀 AI 에이전트 켜는 법 3단계",
+  "source_name": "Cursor 공식 변경 이력 (Multiplayer Agents Everywhere you Work)",
+  "source_url": "https://cursor.com/changelog",
+  "permalink": "https://www.instagram.com/reel/DhpilMSRHuu/"
  }
 ]
