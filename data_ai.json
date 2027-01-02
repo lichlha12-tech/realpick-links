@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-11-25",
-  "title": "온디바이스 AI, 내 폰도 될까? 비행기 모드에서 통역은 돼요",
-  "source_name": "삼성전자 Galaxy AI 공식 페이지·삼성전자서비스, Apple 뉴스룸",
-  "source_url": "https://www.samsung.com/sec/galaxy-ai/",
-  "permalink": "https://www.instagram.com/reel/DgKRMp_RUKV/"
- },
- {
   "date": "2026-11-26",
   "title": "무료 챗GPT 답, 보고서 넣기 전 30초 확인법은?",
   "source_name": "OpenAI 공식 도움말(ChatGPT Free Tier FAQ)",
@@ -418,5 +411,12 @@
   "source_name": "Cursor 공식 변경 이력 (Multiplayer Agents Everywhere you Work)",
   "source_url": "https://cursor.com/changelog",
   "permalink": "https://www.instagram.com/reel/DhpilMSRHuu/"
+ },
+ {
+  "date": "2027-01-02",
+  "title": "제미나이 컴퓨터 사용 한국도 무료 풀렸다! 켜는 법 3단계",
+  "source_name": "Google 공식 Gemini 도움말 (Computer use)",
+  "source_url": "https://support.google.com/gemini/answer/18956635?hl=en",
+  "permalink": "https://www.instagram.com/reel/DhrXUhyK4Kv/"
  }
 ]
